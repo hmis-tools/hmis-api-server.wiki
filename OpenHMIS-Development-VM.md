@@ -1,4 +1,3 @@
-# OpenHMIS Development VM
 This page contains instructions to provide developers new to the OpenHMIS project with a quick on-ramp to contribution. It contains instructions to deploy a development VM intended for use to contribute to the expansion and refinement of the OpenHMIS project.
 
 This document shall guide the developer through:
