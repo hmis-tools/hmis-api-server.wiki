@@ -23,7 +23,7 @@ We will start by installing the necessary software. Extracting the VM will requi
 ## Downloading the VM
 We will download the VM (a virtual hard drive including the operating system, software, and OpenHMIS code.
 
-1. Download the VM. (follow this link to Google Drive folder)
+1. Download the VM currently posted in a Google Drive folder. (https://drive.google.com/folderview?id=0B4u_ywt7L5jucW5BUnhZT3hoV2M&usp=sharing#list)
 2. Extract the VM using 7-zip.
 3. Open the VM in VirtualBox, either by double-clicking pathway.ova or by opening VirtualBox, clicking Start, and browsing to pathway.ova
 4. Login using the username and password found in the Access Appendix.
